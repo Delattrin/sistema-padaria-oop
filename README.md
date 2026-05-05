@@ -1,3 +1,4 @@
+> 🔁 Este projeto faz parte de uma série de evolução. Acompanhe a progressão: [sistema-padaria](https://github.com/Delattrin/sistema-padaria) → **sistema-padaria-oop** → [sistema-notificacoes-padaria](https://github.com/Delattrin/sistema-notificacoes-padaria) → [Padaria-stock](https://github.com/Delattrin/Padaria-stock)
 # 🥖 Sistema Padaria — Versão OOP
 
 Evolução do sistema de caixa para padaria, reescrito aplicando os princípios de **Orientação a Objetos** em Java. Este projeto é uma refatoração do [sistema-padaria](https://github.com/Delattrin/sistema-padaria), com foco em organização, encapsulamento e boas práticas.
